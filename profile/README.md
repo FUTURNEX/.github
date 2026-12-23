@@ -1,29 +1,29 @@
-<img src="https://raw.githubusercontent.com/FUTURNEX/.github/main/profile/futurnex.png" alt="FUTURNEX · Software house italiana. Gestionali su misura e siti web integrati" width="100%">
+<img src="https://raw.githubusercontent.com/FUTURNEX/.github/main/profile/futurnex.png" alt="FUTURNEX · A ogni settore il suo ecosistema." width="100%">
 
-## Dal sito al lavoro di ogni giorno
+**FUTURNEX è una software house italiana.** Creiamo ecosistemi digitali che collegano il sito usato dai clienti, il lavoro quotidiano delle persone e le decisioni di chi guida l’impresa.
 
-Siamo **FUTURNEX**, una software house italiana. Progettiamo il software che usi in azienda e lo colleghiamo al sito che usano i tuoi clienti.
+## RistoNexa · L’ecosistema per la ristorazione
 
-La prima domanda che facciamo a chi ci contatta è **«Quale informazione devi riscrivere ogni giorno in due posti diversi?»**
+**Quanto cambia il margine di una Margherita quando aumenta il prezzo della mozzarella?**
 
-| Dove interveniamo | Cosa realizziamo |
+La risposta comincia nella fattura del fornitore. Dopo aver verificato la voce e aggiornato il costo dell’ingrediente, il titolare ritrova il nuovo costo nelle ricette che lo usano. Può valutare quanto incide su una pizza, su tutto il menu e sui risultati di ciascuna sede.
+
+Lo stesso principio guida il resto di RistoNexa.
+
+| Quando… | Chi lavora con RistoNexa può… |
 | :--- | :--- |
-| **Gestionali su misura** | Riuniamo attività, scadenze e responsabilità in un unico spazio. Ogni persona vede i dati e gli strumenti che le servono. |
-| **Siti web integrati** | Una richiesta dal sito arriva direttamente nel gestionale, con i dettagli necessari per seguirla fino alla risposta. |
-| **Automazione e analisi** | Automatizziamo i passaggi ripetitivi e rendiamo visibili le anomalie, così chi prende le decisioni può verificarle. |
+| Un cliente prenota dal sito | Ritrovare in sala orario, coperti e note della visita, poi assegnare il tavolo. |
+| Si prepara il servizio del sabato | Confrontare i coperti attesi con i turni previsti. Ogni collaboratore trova nell’app l’orario e la sede. |
+| Si chiude il mese | Confrontare i costi del personale con le ore confermate e leggere i risultati locale per locale. |
 
-## RistoNexa · Il nostro progetto per la ristorazione
+L’assistente IA aiuta il titolare a individuare gli scostamenti, suggerisce dove intervenire e verifica nel tempo se i risultati sono migliorati.
 
-Una prenotazione dal sito entra nell’agenda del locale. Chi è in sala può assegnare il tavolo e chi organizza il servizio può confrontare i coperti previsti con il personale in turno.
-
-È così che stiamo costruendo **RistoNexa** per ristoranti, pizzerie e bar. Dalla sala al magazzino, il titolare può seguire scorte, costi e risultati di ogni sede.
-
-[Segui RistoNexa su Instagram](https://www.instagram.com/ristonexa/)
+[Scopri RistoNexa su Instagram](https://www.instagram.com/ristonexa/)
 
 ---
 
-**Parliamo del tuo progetto**
+### Quale decisione richiede ancora di aprire tre programmi diversi?
 
-Scrivici quale passaggio vorresti semplificare e quali strumenti usi oggi.
+Raccontacela. È da qui che partiamo per progettare un ecosistema intorno al tuo lavoro.
 
-[info@futurnex.it](mailto:info@futurnex.it) · [Instagram](https://www.instagram.com/futurnex.it/) · [Facebook](https://www.facebook.com/futurnex/)
+[LinkedIn](https://www.linkedin.com/company/futurnex/) · [info@futurnex.it](mailto:info@futurnex.it) · [Instagram](https://www.instagram.com/futurnex.it/) · [Facebook](https://www.facebook.com/futurnex/)
